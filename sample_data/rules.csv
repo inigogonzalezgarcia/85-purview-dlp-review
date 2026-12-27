@@ -1,0 +1,12 @@
+Policy,Rule,Information,Action,Severity,Alert,Changed,Enabled
+Health data by mail,Many records,International Classification of Diseases (ICD-10-CM),Block with override,High,Yes,2026-05-18,True
+Health data by mail,A few records,International Classification of Diseases (ICD-10-CM),Policy tip,Low,No,2025-03-10,True
+Health data in files,Shared outside,International Classification of Diseases (ICD-10-CM),Block,High,Yes,2026-08-04,True
+Identity documents,Passport number,Spain Passport Number,Block with override,Medium,Yes,2026-02-11,True
+Identity documents,ID card number,Spain DNI,Policy tip,Low,No,2025-06-02,True
+Bank and card data,Card number,Credit Card Number,Block,High,Yes,2026-12-04,True
+Bank and card data,Bank account,International Banking Account Number (IBAN),Block with override,Medium,Yes,2025-01-20,True
+Copies to USB,Health data to USB,International Classification of Diseases (ICD-10-CM),Block with override,High,Yes,2026-12-09,True
+Copies to USB,Card number to USB,Credit Card Number,Block,High,Yes,2026-12-09,True
+Confidential label,Confidential to the outside,Confidential,Block,Medium,No,2025-09-15,True
+GDPR template 2023,EU personal data,EU National Identification Number,Audit,Low,No,2023-11-06,True

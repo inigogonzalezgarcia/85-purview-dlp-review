@@ -1,0 +1,16 @@
+Information,Location,Action,Why
+Health data,Mail,Block with override,Article 9 of GDPR
+Health data,SharePoint,Block,Article 9 of GDPR
+Health data,OneDrive,Block,Article 9 of GDPR
+Health data,Devices,Block with override,Article 9 of GDPR
+Health data,Teams,Block with override,the claims team works in Teams since June
+Card number,Mail,Block,PCI DSS
+Card number,SharePoint,Block,PCI DSS
+Card number,Devices,Block,PCI DSS
+Bank account,Mail,Block with override,
+Bank account,SharePoint,Block with override,
+Identity documents,Mail,Block with override,
+Identity documents,Teams,Block with override,
+Confidential label,Mail,Block,
+Confidential label,SharePoint,Block,
+Confidential label,OneDrive,Block,

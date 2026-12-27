@@ -1,0 +1,257 @@
+Alert,Opened,Policy,Rule,Match,Severity,Status,AssignedTo
+DLP-0001,2026-11-23 08:46,Health data by mail,Many records,M-0003,High,Resolved,Analyst 2
+DLP-0002,2026-11-23 09:13,Identity documents,Passport number,M-0004,Medium,Resolved,Analyst 2
+DLP-0003,2026-11-23 11:00,Bank and card data,Bank account,M-0010,Medium,New,Analyst 2
+DLP-0004,2026-11-23 11:20,Bank and card data,Card number,M-0011,High,Resolved,Analyst 2
+DLP-0005,2026-11-23 11:21,Health data by mail,Many records,M-0012,High,Resolved,Analyst 2
+DLP-0006,2026-11-23 11:40,Bank and card data,Card number,M-0013,High,Resolved,Analyst 2
+DLP-0007,2026-11-23 12:04,Identity documents,Passport number,M-0016,Medium,New,
+DLP-0008,2026-11-23 13:26,Identity documents,Passport number,M-0020,Medium,Resolved,Analyst 2
+DLP-0009,2026-11-23 16:00,Health data by mail,Many records,M-0032,High,Resolved,Analyst 2
+DLP-0010,2026-11-23 16:29,Bank and card data,Card number,M-0034,High,In progress,Analyst 1
+DLP-0011,2026-11-23 17:12,Bank and card data,Card number,M-0042,High,Resolved,Analyst 2
+DLP-0012,2026-11-23 18:41,Identity documents,Passport number,M-0047,Medium,Resolved,Analyst 2
+DLP-0013,2026-11-23 18:45,Identity documents,Passport number,M-0048,Medium,New,
+DLP-0014,2026-11-24 08:10,Identity documents,Passport number,M-0052,Medium,New,
+DLP-0015,2026-11-24 08:27,Identity documents,Passport number,M-0053,Medium,Resolved,Analyst 2
+DLP-0016,2026-11-24 08:31,Identity documents,Passport number,M-0056,Medium,Resolved,Analyst 2
+DLP-0017,2026-11-24 09:00,Bank and card data,Card number,M-0058,High,Resolved,Analyst 2
+DLP-0018,2026-11-24 09:30,Health data by mail,Many records,M-0060,High,Resolved,Analyst 2
+DLP-0019,2026-11-24 10:45,Bank and card data,Bank account,M-0065,Medium,Resolved,Analyst 2
+DLP-0020,2026-11-24 12:32,Identity documents,Passport number,M-0070,Medium,Resolved,Analyst 2
+DLP-0021,2026-11-24 12:33,Identity documents,Passport number,M-0072,Medium,Resolved,Analyst 2
+DLP-0022,2026-11-24 13:09,Health data by mail,Many records,M-0076,High,Resolved,Analyst 1
+DLP-0023,2026-11-24 13:22,Identity documents,Passport number,M-0078,Medium,Resolved,Analyst 2
+DLP-0024,2026-11-24 13:36,Identity documents,Passport number,M-0079,Medium,Resolved,Analyst 2
+DLP-0025,2026-11-24 14:35,Bank and card data,Card number,M-0083,High,Resolved,Analyst 1
+DLP-0026,2026-11-24 14:35,Bank and card data,Card number,M-0084,High,Resolved,Analyst 2
+DLP-0027,2026-11-24 15:41,Identity documents,Passport number,M-0088,Medium,Resolved,Analyst 2
+DLP-0028,2026-11-24 16:02,Bank and card data,Card number,M-0093,High,Resolved,Analyst 1
+DLP-0029,2026-11-24 16:42,Identity documents,Passport number,M-0095,Medium,Resolved,Analyst 2
+DLP-0030,2026-11-24 17:10,Identity documents,Passport number,M-0096,Medium,Resolved,Analyst 2
+DLP-0031,2026-11-24 17:26,Identity documents,Passport number,M-0098,Medium,Resolved,Analyst 2
+DLP-0032,2026-11-24 17:33,Bank and card data,Bank account,M-0101,Medium,New,
+DLP-0033,2026-11-24 18:52,Identity documents,Passport number,M-0108,Medium,Resolved,Analyst 2
+DLP-0034,2026-11-24 19:02,Identity documents,Passport number,M-0109,Medium,New,Analyst 2
+DLP-0035,2026-11-25 08:04,Health data by mail,Many records,M-0110,High,Resolved,Analyst 1
+DLP-0036,2026-11-25 09:44,Identity documents,Passport number,M-0116,Medium,New,
+DLP-0037,2026-11-25 12:25,Identity documents,Passport number,M-0125,Medium,New,
+DLP-0038,2026-11-25 12:41,Bank and card data,Bank account,M-0127,Medium,Resolved,Analyst 2
+DLP-0039,2026-11-25 13:08,Identity documents,Passport number,M-0130,Medium,Resolved,Analyst 2
+DLP-0040,2026-11-25 13:49,Health data by mail,Many records,M-0135,High,In progress,Analyst 1
+DLP-0041,2026-11-25 14:05,Bank and card data,Card number,M-0136,High,Resolved,Analyst 1
+DLP-0042,2026-11-25 14:22,Bank and card data,Card number,M-0137,High,Resolved,Analyst 2
+DLP-0043,2026-11-25 16:28,Bank and card data,Card number,M-0142,High,Resolved,Analyst 2
+DLP-0044,2026-11-25 17:28,Identity documents,Passport number,M-0144,Medium,Resolved,Analyst 2
+DLP-0045,2026-11-25 18:29,Identity documents,Passport number,M-0147,Medium,Resolved,Analyst 2
+DLP-0046,2026-11-26 08:25,Bank and card data,Card number,M-0152,High,Resolved,Analyst 2
+DLP-0047,2026-11-26 09:34,Health data by mail,Many records,M-0158,High,Resolved,Analyst 1
+DLP-0048,2026-11-26 09:51,Bank and card data,Bank account,M-0160,Medium,New,
+DLP-0049,2026-11-26 10:53,Identity documents,Passport number,M-0164,Medium,Resolved,Analyst 2
+DLP-0050,2026-11-26 12:41,Bank and card data,Card number,M-0173,High,Resolved,Analyst 2
+DLP-0051,2026-11-26 13:44,Health data by mail,Many records,M-0177,High,Resolved,Analyst 2
+DLP-0052,2026-11-26 14:01,Identity documents,Passport number,M-0178,Medium,Resolved,Analyst 2
+DLP-0053,2026-11-26 14:30,Bank and card data,Bank account,M-0181,Medium,New,Analyst 2
+DLP-0054,2026-11-26 16:43,Identity documents,Passport number,M-0194,Medium,Resolved,Analyst 2
+DLP-0055,2026-11-26 17:05,Bank and card data,Bank account,M-0196,Medium,Resolved,Analyst 2
+DLP-0056,2026-11-26 17:34,Bank and card data,Card number,M-0197,High,Resolved,Analyst 1
+DLP-0057,2026-11-26 17:56,Health data by mail,Many records,M-0198,High,New,
+DLP-0058,2026-11-26 18:01,Identity documents,Passport number,M-0199,Medium,Resolved,Analyst 2
+DLP-0059,2026-11-26 18:54,Bank and card data,Card number,M-0202,High,Resolved,Analyst 2
+DLP-0060,2026-11-26 18:58,Identity documents,Passport number,M-0203,Medium,Resolved,Analyst 2
+DLP-0061,2026-11-27 08:16,Bank and card data,Bank account,M-0205,Medium,New,Analyst 2
+DLP-0062,2026-11-27 08:25,Bank and card data,Card number,M-0206,High,Resolved,Analyst 1
+DLP-0063,2026-11-27 08:43,Bank and card data,Card number,M-0207,High,Resolved,Analyst 1
+DLP-0064,2026-11-27 08:59,Identity documents,Passport number,M-0210,Medium,Resolved,Analyst 2
+DLP-0065,2026-11-27 10:20,Bank and card data,Bank account,M-0216,Medium,Resolved,Analyst 2
+DLP-0066,2026-11-27 10:32,Identity documents,Passport number,M-0217,Medium,Resolved,Analyst 2
+DLP-0067,2026-11-27 12:49,Bank and card data,Card number,M-0222,High,Resolved,Analyst 2
+DLP-0068,2026-11-27 12:59,Identity documents,Passport number,M-0225,Medium,Resolved,Analyst 2
+DLP-0069,2026-11-27 13:00,Health data by mail,Many records,M-0226,High,Resolved,Analyst 2
+DLP-0070,2026-11-27 13:21,Identity documents,Passport number,M-0227,Medium,New,Analyst 2
+DLP-0071,2026-11-27 13:40,Health data by mail,Many records,M-0229,High,Resolved,Analyst 2
+DLP-0072,2026-11-27 14:51,Identity documents,Passport number,M-0233,Medium,Resolved,Analyst 2
+DLP-0073,2026-11-27 15:10,Bank and card data,Card number,M-0235,High,In progress,Analyst 1
+DLP-0074,2026-11-27 15:14,Identity documents,Passport number,M-0236,Medium,Resolved,Analyst 2
+DLP-0075,2026-11-27 16:17,Health data by mail,Many records,M-0241,High,Resolved,Analyst 1
+DLP-0076,2026-11-27 16:23,Bank and card data,Card number,M-0242,High,Resolved,Analyst 1
+DLP-0077,2026-11-27 18:19,Identity documents,Passport number,M-0252,Medium,Resolved,Analyst 2
+DLP-0078,2026-11-27 18:23,Health data by mail,Many records,M-0253,High,Resolved,Analyst 1
+DLP-0079,2026-11-30 08:31,Health data by mail,Many records,M-0256,High,Resolved,Analyst 2
+DLP-0080,2026-11-30 08:31,Identity documents,Passport number,M-0257,Medium,Resolved,Analyst 2
+DLP-0081,2026-11-30 08:41,Bank and card data,Card number,M-0258,High,Resolved,Analyst 2
+DLP-0082,2026-11-30 09:57,Identity documents,Passport number,M-0262,Medium,Resolved,Analyst 2
+DLP-0083,2026-11-30 10:16,Health data by mail,Many records,M-0264,High,Resolved,Analyst 2
+DLP-0084,2026-11-30 11:27,Bank and card data,Bank account,M-0267,Medium,Resolved,Analyst 2
+DLP-0085,2026-11-30 11:59,Health data by mail,Many records,M-0269,High,Resolved,Analyst 1
+DLP-0086,2026-11-30 13:54,Identity documents,Passport number,M-0275,Medium,New,Analyst 2
+DLP-0087,2026-11-30 14:28,Bank and card data,Card number,M-0277,High,Resolved,Analyst 1
+DLP-0088,2026-11-30 15:03,Identity documents,Passport number,M-0282,Medium,New,Analyst 2
+DLP-0089,2026-11-30 15:42,Bank and card data,Card number,M-0283,High,Resolved,Analyst 1
+DLP-0090,2026-11-30 16:54,Bank and card data,Card number,M-0292,High,Resolved,Analyst 1
+DLP-0091,2026-11-30 17:20,Bank and card data,Card number,M-0296,High,Resolved,Analyst 1
+DLP-0092,2026-11-30 17:51,Health data by mail,Many records,M-0299,High,Resolved,Analyst 1
+DLP-0093,2026-11-30 18:19,Identity documents,Passport number,M-0300,Medium,Resolved,Analyst 2
+DLP-0094,2026-12-01 09:22,Bank and card data,Bank account,M-0305,Medium,Resolved,Analyst 2
+DLP-0095,2026-12-01 10:07,Identity documents,Passport number,M-0310,Medium,Resolved,Analyst 2
+DLP-0096,2026-12-01 10:27,Identity documents,Passport number,M-0311,Medium,Resolved,Analyst 2
+DLP-0097,2026-12-01 11:32,Bank and card data,Bank account,M-0313,Medium,Resolved,Analyst 2
+DLP-0098,2026-12-01 11:46,Health data by mail,Many records,M-0316,High,Resolved,Analyst 2
+DLP-0099,2026-12-01 12:07,Bank and card data,Bank account,M-0317,Medium,New,
+DLP-0100,2026-12-01 12:37,Bank and card data,Card number,M-0320,High,Resolved,Analyst 1
+DLP-0101,2026-12-01 12:47,Bank and card data,Card number,M-0321,High,Resolved,Analyst 2
+DLP-0102,2026-12-01 12:58,Identity documents,Passport number,M-0323,Medium,Resolved,Analyst 2
+DLP-0103,2026-12-01 13:32,Bank and card data,Card number,M-0327,High,Resolved,Analyst 2
+DLP-0104,2026-12-01 14:07,Identity documents,Passport number,M-0329,Medium,Resolved,Analyst 2
+DLP-0105,2026-12-01 14:37,Identity documents,Passport number,M-0333,Medium,Resolved,Analyst 2
+DLP-0106,2026-12-01 15:08,Bank and card data,Card number,M-0334,High,Resolved,Analyst 2
+DLP-0107,2026-12-01 15:15,Health data by mail,Many records,M-0336,High,Resolved,Analyst 2
+DLP-0108,2026-12-01 15:56,Identity documents,Passport number,M-0339,Medium,Resolved,Analyst 2
+DLP-0109,2026-12-01 16:23,Health data by mail,Many records,M-0341,High,Resolved,Analyst 1
+DLP-0110,2026-12-01 17:12,Bank and card data,Card number,M-0345,High,Resolved,Analyst 1
+DLP-0111,2026-12-01 18:12,Bank and card data,Card number,M-0350,High,Resolved,Analyst 2
+DLP-0112,2026-12-01 18:21,Identity documents,Passport number,M-0351,Medium,Resolved,Analyst 2
+DLP-0113,2026-12-01 18:24,Health data by mail,Many records,M-0352,High,Resolved,Analyst 2
+DLP-0114,2026-12-01 18:26,Identity documents,Passport number,M-0353,Medium,Resolved,Analyst 2
+DLP-0115,2026-12-01 18:49,Identity documents,Passport number,M-0355,Medium,New,Analyst 2
+DLP-0116,2026-12-02 08:07,Health data by mail,Many records,M-0356,High,Resolved,Analyst 2
+DLP-0117,2026-12-02 08:16,Bank and card data,Card number,M-0357,High,Resolved,Analyst 2
+DLP-0118,2026-12-02 08:20,Health data by mail,Many records,M-0358,High,Resolved,Analyst 2
+DLP-0119,2026-12-02 08:29,Identity documents,Passport number,M-0359,Medium,Resolved,Analyst 2
+DLP-0120,2026-12-02 09:03,Bank and card data,Card number,M-0363,High,Resolved,Analyst 1
+DLP-0121,2026-12-02 09:37,Bank and card data,Bank account,M-0366,Medium,New,Analyst 2
+DLP-0122,2026-12-02 09:43,Identity documents,Passport number,M-0367,Medium,Resolved,Analyst 2
+DLP-0123,2026-12-02 09:51,Identity documents,Passport number,M-0368,Medium,Resolved,Analyst 2
+DLP-0124,2026-12-02 10:23,Bank and card data,Card number,M-0370,High,Resolved,Analyst 2
+DLP-0125,2026-12-02 10:27,Health data by mail,Many records,M-0372,High,Resolved,Analyst 2
+DLP-0126,2026-12-02 11:04,Identity documents,Passport number,M-0374,Medium,Resolved,Analyst 2
+DLP-0127,2026-12-02 11:04,Bank and card data,Bank account,M-0375,Medium,New,
+DLP-0128,2026-12-02 11:55,Identity documents,Passport number,M-0377,Medium,Resolved,Analyst 2
+DLP-0129,2026-12-02 13:35,Identity documents,Passport number,M-0386,Medium,Resolved,Analyst 2
+DLP-0130,2026-12-02 15:15,Bank and card data,Bank account,M-0390,Medium,New,Analyst 2
+DLP-0131,2026-12-02 15:49,Health data by mail,Many records,M-0393,High,Resolved,Analyst 2
+DLP-0132,2026-12-02 16:12,Bank and card data,Card number,M-0394,High,Resolved,Analyst 1
+DLP-0133,2026-12-02 17:45,Health data by mail,Many records,M-0401,High,Resolved,Analyst 2
+DLP-0134,2026-12-02 18:22,Bank and card data,Bank account,M-0406,Medium,Resolved,Analyst 2
+DLP-0135,2026-12-02 18:26,Bank and card data,Card number,M-0408,High,In progress,Analyst 2
+DLP-0136,2026-12-02 18:57,Identity documents,Passport number,M-0412,Medium,Resolved,Analyst 2
+DLP-0137,2026-12-03 09:18,Health data by mail,Many records,M-0418,High,New,
+DLP-0138,2026-12-03 09:37,Bank and card data,Card number,M-0419,High,Resolved,Analyst 1
+DLP-0139,2026-12-03 09:56,Health data by mail,Many records,M-0421,High,Resolved,Analyst 2
+DLP-0140,2026-12-03 10:01,Identity documents,Passport number,M-0422,Medium,New,
+DLP-0141,2026-12-03 11:07,Bank and card data,Bank account,M-0428,Medium,Resolved,Analyst 2
+DLP-0142,2026-12-03 13:39,Identity documents,Passport number,M-0439,Medium,Resolved,Analyst 2
+DLP-0143,2026-12-03 16:28,Health data by mail,Many records,M-0450,High,Resolved,Analyst 2
+DLP-0144,2026-12-03 17:21,Health data by mail,Many records,M-0453,High,Resolved,Analyst 2
+DLP-0145,2026-12-03 18:29,Bank and card data,Bank account,M-0456,Medium,New,
+DLP-0146,2026-12-04 08:42,Identity documents,Passport number,M-0460,Medium,Resolved,Analyst 2
+DLP-0147,2026-12-04 09:32,Identity documents,Passport number,M-0466,Medium,New,
+DLP-0148,2026-12-04 10:30,Identity documents,Passport number,M-0474,Medium,New,
+DLP-0149,2026-12-04 12:05,Health data by mail,Many records,M-0480,High,In progress,Analyst 2
+DLP-0150,2026-12-04 12:48,Identity documents,Passport number,M-0483,Medium,New,Analyst 2
+DLP-0151,2026-12-04 13:21,Health data by mail,Many records,M-0485,High,Resolved,Analyst 2
+DLP-0152,2026-12-04 14:14,Health data by mail,Many records,M-0486,High,Resolved,Analyst 2
+DLP-0153,2026-12-04 14:48,Bank and card data,Bank account,M-0490,Medium,New,Analyst 2
+DLP-0154,2026-12-04 15:57,Identity documents,Passport number,M-0494,Medium,Resolved,Analyst 2
+DLP-0155,2026-12-04 17:38,Identity documents,Passport number,M-0506,Medium,Resolved,Analyst 2
+DLP-0156,2026-12-04 18:26,Identity documents,Passport number,M-0511,Medium,Resolved,Analyst 2
+DLP-0157,2026-12-09 11:01,Identity documents,Passport number,M-0523,Medium,Resolved,Analyst 2
+DLP-0158,2026-12-09 11:14,Health data by mail,Many records,M-0525,High,Resolved,Analyst 2
+DLP-0159,2026-12-09 11:27,Bank and card data,Bank account,M-0528,Medium,Resolved,Analyst 2
+DLP-0160,2026-12-09 11:35,Bank and card data,Bank account,M-0530,Medium,Resolved,Analyst 2
+DLP-0161,2026-12-09 12:07,Identity documents,Passport number,M-0532,Medium,Resolved,Analyst 2
+DLP-0162,2026-12-09 13:29,Bank and card data,Bank account,M-0537,Medium,Resolved,Analyst 2
+DLP-0163,2026-12-09 14:05,Identity documents,Passport number,M-0540,Medium,Resolved,Analyst 2
+DLP-0164,2026-12-09 14:14,Identity documents,Passport number,M-0541,Medium,Resolved,Analyst 2
+DLP-0165,2026-12-09 14:43,Identity documents,Passport number,M-0544,Medium,New,Analyst 2
+DLP-0166,2026-12-09 15:29,Health data by mail,Many records,M-0548,High,Resolved,Analyst 2
+DLP-0167,2026-12-09 16:34,Identity documents,Passport number,M-0553,Medium,Resolved,Analyst 2
+DLP-0168,2026-12-09 16:55,Identity documents,Passport number,M-0556,Medium,Resolved,Analyst 2
+DLP-0169,2026-12-10 08:11,Identity documents,Passport number,M-0565,Medium,Resolved,Analyst 2
+DLP-0170,2026-12-10 09:01,Identity documents,Passport number,M-0568,Medium,Resolved,Analyst 2
+DLP-0171,2026-12-10 11:51,Identity documents,Passport number,M-0580,Medium,Resolved,Analyst 2
+DLP-0172,2026-12-10 12:44,Health data by mail,Many records,M-0584,High,Resolved,Analyst 1
+DLP-0173,2026-12-10 14:03,Health data by mail,Many records,M-0589,High,Resolved,Analyst 1
+DLP-0174,2026-12-10 14:08,Identity documents,Passport number,M-0590,Medium,Resolved,Analyst 2
+DLP-0175,2026-12-10 16:13,Bank and card data,Bank account,M-0598,Medium,New,Analyst 2
+DLP-0176,2026-12-10 17:30,Identity documents,Passport number,M-0601,Medium,New,Analyst 2
+DLP-0177,2026-12-10 18:54,Health data by mail,Many records,M-0608,High,Resolved,Analyst 2
+DLP-0178,2026-12-11 08:05,Identity documents,Passport number,M-0609,Medium,Resolved,Analyst 2
+DLP-0179,2026-12-11 09:35,Identity documents,Passport number,M-0612,Medium,Resolved,Analyst 2
+DLP-0180,2026-12-11 10:41,Identity documents,Passport number,M-0618,Medium,Resolved,Analyst 2
+DLP-0181,2026-12-11 10:49,Bank and card data,Bank account,M-0619,Medium,Resolved,Analyst 2
+DLP-0182,2026-12-11 11:40,Health data by mail,Many records,M-0623,High,Resolved,Analyst 1
+DLP-0183,2026-12-11 14:49,Bank and card data,Bank account,M-0638,Medium,Resolved,Analyst 2
+DLP-0184,2026-12-11 17:09,Identity documents,Passport number,M-0641,Medium,New,Analyst 2
+DLP-0185,2026-12-14 08:53,Identity documents,Passport number,M-0647,Medium,New,
+DLP-0186,2026-12-14 09:05,Identity documents,Passport number,M-0649,Medium,Resolved,Analyst 2
+DLP-0187,2026-12-14 09:50,Bank and card data,Bank account,M-0652,Medium,New,
+DLP-0188,2026-12-14 10:13,Identity documents,Passport number,M-0654,Medium,Resolved,Analyst 2
+DLP-0189,2026-12-14 13:52,Identity documents,Passport number,M-0671,Medium,Resolved,Analyst 2
+DLP-0190,2026-12-14 14:07,Identity documents,Passport number,M-0672,Medium,New,Analyst 2
+DLP-0191,2026-12-14 14:53,Health data by mail,Many records,M-0676,High,Resolved,Analyst 1
+DLP-0192,2026-12-14 15:16,Health data by mail,Many records,M-0678,High,Resolved,Analyst 2
+DLP-0193,2026-12-14 15:24,Health data by mail,Many records,M-0679,High,Resolved,Analyst 1
+DLP-0194,2026-12-14 15:59,Health data by mail,Many records,M-0682,High,Resolved,Analyst 1
+DLP-0195,2026-12-14 17:40,Bank and card data,Bank account,M-0686,Medium,Resolved,Analyst 2
+DLP-0196,2026-12-15 11:01,Bank and card data,Bank account,M-0702,Medium,New,
+DLP-0197,2026-12-15 11:20,Identity documents,Passport number,M-0706,Medium,Resolved,Analyst 2
+DLP-0198,2026-12-15 11:49,Identity documents,Passport number,M-0708,Medium,Resolved,Analyst 2
+DLP-0199,2026-12-15 12:47,Identity documents,Passport number,M-0711,Medium,Resolved,Analyst 2
+DLP-0200,2026-12-15 14:01,Identity documents,Passport number,M-0714,Medium,Resolved,Analyst 2
+DLP-0201,2026-12-15 14:27,Health data by mail,Many records,M-0715,High,Resolved,Analyst 2
+DLP-0202,2026-12-15 15:17,Identity documents,Passport number,M-0718,Medium,Resolved,Analyst 2
+DLP-0203,2026-12-15 15:29,Health data by mail,Many records,M-0719,High,Resolved,Analyst 2
+DLP-0204,2026-12-15 16:26,Identity documents,Passport number,M-0722,Medium,Resolved,Analyst 2
+DLP-0205,2026-12-15 17:26,Health data by mail,Many records,M-0726,High,Resolved,Analyst 2
+DLP-0206,2026-12-15 18:25,Identity documents,Passport number,M-0730,Medium,Resolved,Analyst 2
+DLP-0207,2026-12-15 18:52,Identity documents,Passport number,M-0732,Medium,Resolved,Analyst 2
+DLP-0208,2026-12-16 08:05,Health data by mail,Many records,M-0733,High,Resolved,Analyst 1
+DLP-0209,2026-12-16 09:25,Identity documents,Passport number,M-0741,Medium,New,
+DLP-0210,2026-12-16 10:25,Identity documents,Passport number,M-0743,Medium,Resolved,Analyst 2
+DLP-0211,2026-12-16 12:07,Identity documents,Passport number,M-0751,Medium,Resolved,Analyst 2
+DLP-0212,2026-12-16 12:17,Identity documents,Passport number,M-0753,Medium,Resolved,Analyst 2
+DLP-0213,2026-12-16 12:20,Identity documents,Passport number,M-0754,Medium,Resolved,Analyst 2
+DLP-0214,2026-12-16 12:24,Health data by mail,Many records,M-0755,High,Resolved,Analyst 2
+DLP-0215,2026-12-16 12:52,Identity documents,Passport number,M-0759,Medium,Resolved,Analyst 2
+DLP-0216,2026-12-16 13:27,Identity documents,Passport number,M-0761,Medium,Resolved,Analyst 2
+DLP-0217,2026-12-16 13:56,Health data by mail,Many records,M-0765,High,Resolved,Analyst 1
+DLP-0218,2026-12-16 14:41,Identity documents,Passport number,M-0767,Medium,Resolved,Analyst 2
+DLP-0219,2026-12-16 15:27,Identity documents,Passport number,M-0769,Medium,New,
+DLP-0220,2026-12-16 15:34,Bank and card data,Bank account,M-0770,Medium,Resolved,Analyst 2
+DLP-0221,2026-12-16 16:38,Identity documents,Passport number,M-0773,Medium,Resolved,Analyst 2
+DLP-0222,2026-12-16 18:25,Health data by mail,Many records,M-0779,High,New,
+DLP-0223,2026-12-17 08:18,Health data by mail,Many records,M-0781,High,Resolved,Analyst 1
+DLP-0224,2026-12-17 09:26,Identity documents,Passport number,M-0787,Medium,New,Analyst 2
+DLP-0225,2026-12-17 10:08,Health data by mail,Many records,M-0792,High,Resolved,Analyst 1
+DLP-0226,2026-12-17 10:22,Identity documents,Passport number,M-0794,Medium,Resolved,Analyst 2
+DLP-0227,2026-12-17 10:49,Identity documents,Passport number,M-0797,Medium,Resolved,Analyst 2
+DLP-0228,2026-12-17 11:07,Bank and card data,Bank account,M-0800,Medium,New,
+DLP-0229,2026-12-17 12:59,Identity documents,Passport number,M-0805,Medium,New,
+DLP-0230,2026-12-17 14:54,Health data by mail,Many records,M-0814,High,Resolved,Analyst 2
+DLP-0231,2026-12-17 15:38,Identity documents,Passport number,M-0817,Medium,Resolved,Analyst 2
+DLP-0232,2026-12-17 15:58,Health data by mail,Many records,M-0818,High,Resolved,Analyst 1
+DLP-0233,2026-12-17 16:30,Identity documents,Passport number,M-0820,Medium,Resolved,Analyst 2
+DLP-0234,2026-12-18 08:05,Identity documents,Passport number,M-0831,Medium,Resolved,Analyst 2
+DLP-0235,2026-12-18 08:14,Identity documents,Passport number,M-0832,Medium,Resolved,Analyst 2
+DLP-0236,2026-12-18 09:08,Identity documents,Passport number,M-0835,Medium,Resolved,Analyst 2
+DLP-0237,2026-12-18 09:28,Bank and card data,Bank account,M-0836,Medium,Resolved,Analyst 2
+DLP-0238,2026-12-18 11:43,Identity documents,Passport number,M-0846,Medium,Resolved,Analyst 2
+DLP-0239,2026-12-18 13:17,Identity documents,Passport number,M-0852,Medium,Resolved,Analyst 2
+DLP-0240,2026-12-18 13:27,Identity documents,Passport number,M-0854,Medium,Resolved,Analyst 2
+DLP-0241,2026-12-18 13:41,Health data by mail,Many records,M-0855,High,In progress,Analyst 1
+DLP-0242,2026-12-18 15:00,Identity documents,Passport number,M-0866,Medium,Resolved,Analyst 2
+DLP-0243,2026-12-18 16:08,Health data by mail,Many records,M-0870,High,In progress,Analyst 2
+DLP-0244,2026-12-18 18:30,Health data by mail,Many records,M-0880,High,Resolved,Analyst 2
+DLP-0245,2026-12-21 09:52,Health data by mail,Many records,M-0889,High,In progress,Analyst 1
+DLP-0246,2026-12-21 10:26,Identity documents,Passport number,M-0892,Medium,Resolved,Analyst 2
+DLP-0247,2026-12-21 13:01,Health data by mail,Many records,M-0900,High,In progress,Analyst 2
+DLP-0248,2026-12-21 14:43,Identity documents,Passport number,M-0909,Medium,Resolved,Analyst 2
+DLP-0249,2026-12-21 15:27,Identity documents,Passport number,M-0912,Medium,Resolved,Analyst 2
+DLP-0250,2026-12-21 15:50,Identity documents,Passport number,M-0914,Medium,New,
+DLP-0251,2026-12-21 16:55,Identity documents,Passport number,M-0916,Medium,New,
+DLP-0252,2026-12-21 17:34,Identity documents,Passport number,M-0918,Medium,Resolved,Analyst 2
+DLP-0253,2026-12-21 17:36,Health data by mail,Many records,M-0919,High,Resolved,Analyst 1
+DLP-0254,2026-12-21 18:16,Identity documents,Passport number,M-0921,Medium,Resolved,Analyst 2
+DLP-0255,2026-12-21 18:56,Health data by mail,Many records,M-0926,High,In progress,Analyst 1
+DLP-0256,2026-12-22 08:30,Identity documents,Passport number,M-0928,Medium,Resolved,Analyst 2

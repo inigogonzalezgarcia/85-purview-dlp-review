@@ -1,0 +1,44 @@
+{
+  "organisation": "Humongous Insurance",
+  "review": "2026-12-22 09:00",
+  "days": 30,
+  "test_days": 30,
+  "wrong_red": 40,
+  "big": 100,
+  "label_target": 80,
+  "exposed": 500,
+  "alert_days": {
+    "High": 3,
+    "Medium": 10,
+    "Low": 30
+  },
+  "groups": {
+    "Health data": [
+      "International Classification of Diseases (ICD-10-CM)"
+    ],
+    "Card number": [
+      "Credit Card Number"
+    ],
+    "Bank account": [
+      "International Banking Account Number (IBAN)"
+    ],
+    "Identity documents": [
+      "Spain Passport Number",
+      "Spain DNI"
+    ],
+    "Confidential label": [
+      "Confidential"
+    ]
+  },
+  "holidays": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-06"
+  ],
+  "owners": {
+    "dlp": "Purview administrator",
+    "privacy": "Data protection officer",
+    "desk": "Security operations",
+    "sites": "SharePoint team"
+  }
+}

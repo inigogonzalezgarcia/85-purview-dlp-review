@@ -1,0 +1,4 @@
+Policy,Excluded,People,Reason,Until
+Health data by mail,Claims centre in Seville,140,Migration of the claims application,2026-09-30
+Bank and card data,Payments robot account,0,Sends the refund file to the bank every night,
+Confidential label,External auditors,6,Audit of 2026,2027-02-28
